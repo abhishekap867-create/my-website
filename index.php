@@ -1,13 +1,13 @@
 ﻿<?php
 $profile = array(
-    'name' => 'abhishek shetty',
-    'title' => 'Full-Stack Developer with a cybersecurity edge.',
-    'summary' => 'Results-driven BCA fresher specializing in full-stack web development, backend engineering, and cybersecurity. I enjoy building secure, database-driven applications that combine clean interfaces, reliable backend logic, and practical problem solving.',
+    'name' => 'shettiiiiii',
+    'title' => 'Full-Stack Developer and AI Enthusiast.',
+    'summary' => 'Results-driven BCA fresher specializing in full-stack web development, backend engineering, generative AI, and prompt-driven applications. I enjoy building practical digital products with clean interfaces and reliable logic.',
     'location' => 'Davanagere, Karnataka',
     'phone' => '+91 6362479867',
     'phone_link' => 'tel:+916362479867',
     'email' => 'abhishekap867@gmail.com',
-    'image' => 'assets/profile-photo.jpg',
+    'image' => 'assets/profile-photo.jpg?v=202612311434',
     'resume' => 'assets/SHETTY-A-P-RESUME.pdf',
 );
 
@@ -27,7 +27,7 @@ $focusCards = array(
     array(
         'label' => 'What I bring',
         'title' => 'Full-stack execution',
-        'copy' => 'Comfortable working across HTML, CSS, PHP, JavaScript, databases, and security fundamentals.',
+        'copy' => 'Comfortable working across HTML, CSS, PHP, JavaScript, databases, and AI-powered applications.',
     ),
     array(
         'label' => 'How I work',
@@ -43,34 +43,34 @@ $focusCards = array(
 
 $skills = array(
     array(
-        'title' => 'Languages',
-        'copy' => 'A solid base for application logic, backend work, and structured programming.',
-        'items' => array('C', 'C# (.NET)', 'Java', 'Python', 'PHP'),
+        'title' => 'Generative AI',
+        'copy' => 'Building and using generative AI solutions for text, images, automation, and intelligent workflows.',
+        'items' => array('Generative AI', 'Large Language Models', 'RAG', 'AI Workflows', 'Text Generation'),
+    ),
+    array(
+        'title' => 'Prompt Engineering',
+        'copy' => 'Creating clear prompts, structured instructions, reusable templates, and reliable AI responses.',
+        'items' => array('Prompt Design', 'Prompt Optimization', 'Few-Shot Prompting', 'Chain-of-Thought', 'System Prompts'),
+    ),
+    array(
+        'title' => 'AI Development',
+        'copy' => 'Developing AI-powered applications and integrating models through APIs and backend systems.',
+        'items' => array('Python', 'AI APIs', 'OpenAI Tools', 'LangChain', 'Model Integration'),
+    ),
+    array(
+        'title' => 'AI Content Creation',
+        'copy' => 'Using AI tools to plan, write, edit, and improve engaging digital content.',
+        'items' => array('AI Writing', 'Content Strategy', 'SEO Content', 'Editing', 'Social Media'),
     ),
     array(
         'title' => 'Web Development',
-        'copy' => 'Tools and technologies used to build modern, responsive, data-driven applications.',
-        'items' => array('HTML5', 'CSS3', 'JavaScript', 'REST APIs', 'Server-Side PHP', 'ASP.NET'),
+        'copy' => 'Building modern, responsive, and intelligent full-stack web applications.',
+        'items' => array('HTML5', 'CSS3', 'JavaScript', 'PHP', 'REST APIs', 'MySQL'),
     ),
     array(
-        'title' => 'Databases',
-        'copy' => 'Experience working with relational data, schema planning, and query-driven systems.',
-        'items' => array('MySQL', 'SQL', 'Oracle 10g', 'Schema Design', 'Query Optimization', 'Relational Modelling'),
-    ),
-    array(
-        'title' => 'Cybersecurity',
-        'copy' => 'Security-focused concepts applied in academic projects and web workflows.',
-        'items' => array('Threat Detection', 'Malware Analysis', 'URL Parsing', 'Session Management', 'Input Validation'),
-    ),
-    array(
-        'title' => 'Developer Tools',
-        'copy' => 'Everyday tools and practices that support clean project delivery.',
-        'items' => array('Git', 'GitHub', 'VS Code', 'OOP', 'DBMS', 'SDLC', 'Agile Basics'),
-    ),
-    array(
-        'title' => 'Soft Skills',
-        'copy' => 'The habits I bring into teamwork, debugging, communication, and delivery.',
-        'items' => array('Problem Solving', 'Debugging', 'Teamwork', 'Documentation', 'Analytical Thinking'),
+        'title' => 'AI Tools & Automation',
+        'copy' => 'Automating repetitive tasks and creating practical AI-assisted developer workflows.',
+        'items' => array('Automation', 'Chatbots', 'AI Assistants', 'GitHub Copilot', 'Data Analysis'),
     ),
 );
 
@@ -78,26 +78,26 @@ $projects = array(
     array(
         'year' => '2026',
         'type' => 'Academic Project',
-        'name' => 'File Malware Scanner and Threat Detection System',
-        'summary' => 'A full-stack PHP and MySQL application for scanning uploaded files using malware signatures and dangerous extension filtering.',
+        'name' => 'AI Content Generator',
+        'summary' => 'A full-stack PHP and MySQL application that creates, organizes, and improves written content with AI-assisted workflows.',
         'points' => array(
-            'Built secure upload and scan workflows with signature-based analysis.',
-            'Created an admin dashboard with authentication, scan history, and analytics.',
-            'Applied security-aware thinking inspired by practical OWASP-style safeguards.',
+            'Built content generation workflows with reusable prompt templates.',
+            'Created an admin dashboard for saved prompts, generated results, and analytics.',
+            'Designed organized data storage for content categories and history.',
         ),
-        'stack' => array('PHP', 'MySQL', 'JavaScript', 'Cybersecurity'),
+        'stack' => array('PHP', 'MySQL', 'JavaScript', 'Generative AI'),
     ),
     array(
         'year' => '2026',
         'type' => 'Academic Project',
-        'name' => 'Cyber Fraud Detection System',
-        'summary' => 'A threat-prevention platform using Python algorithms to parse and flag malicious or suspicious URLs in real time.',
+        'name' => 'AI Chat Assistant',
+        'summary' => 'A Python and PHP assistant that answers questions, improves prompts, and supports everyday content and development tasks.',
         'points' => array(
-            'Engineered URL analysis workflows for detecting suspicious link behavior.',
-            'Designed a secure relational database for threat metrics and logging.',
-            'Built a PHP admin console with live dashboards for review and monitoring.',
+            'Built conversational workflows for AI-powered responses.',
+            'Designed a relational database for chat history and prompt management.',
+            'Created a PHP dashboard for testing, reviewing, and organizing interactions.',
         ),
-        'stack' => array('Python', 'PHP', 'MySQL', 'Security Analytics'),
+        'stack' => array('Python', 'PHP', 'MySQL', 'Prompt Engineering'),
     ),
     array(
         'year' => '2026',
@@ -147,7 +147,7 @@ $education = array(
 );
 
 $achievements = array(
-    'Fundamentals of Cyber Security - IBM',
+    'AI and Generative AI Foundations',
     '1st Place - Aakansha Technical Fest',
 );
 
@@ -181,8 +181,8 @@ function escape($value)
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo escape($profile['name']) ?> | Modern Portfolio</title>
-    <meta name="description" content="Modern personal portfolio for <?php echo escape($profile['name']) ?>, a full-stack developer and cybersecurity enthusiast.">
-    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Modern personal portfolio for <?php echo escape($profile['name']) ?>, a full-stack developer and AI enthusiast.">
+    <link rel="stylesheet" href="style.css?v=202612311430">
 </head>
 <body>
     <header class="site-header">
@@ -211,7 +211,7 @@ function escape($value)
         <header class="hero" id="top">
             <div class="hero-layout">
                 <section class="hero-copy">
-                    <p class="hero-kicker">Open to software developer and security analyst opportunities</p>
+                    <p class="hero-kicker">Open to software developer and AI opportunities</p>
                     <h1><?php echo escape($profile['name']) ?></h1>
                     <p class="hero-subtitle"><?php echo escape($profile['title']) ?></p>
                     <p class="hero-summary"><?php echo escape($profile['summary']) ?></p>
@@ -238,21 +238,15 @@ function escape($value)
                 </section>
 
                 <aside class="hero-visual">
+                    <span class="hero-name" aria-hidden="true"><?php echo escape($profile['name']) ?></span>
                     <div class="portrait-card">
                         <div class="portrait-frame">
                             <img src="<?php echo escape($profile['image']) ?>" alt="Portrait of <?php echo escape($profile['name']) ?>">
                         </div>
-                        <div class="portrait-badge">Security-minded developer</div>
                     </div>
-
-                    <div class="signal-card signal-card-top">
-                        <span class="signal-title">Primary Stack</span>
-                        <strong>PHP, MySQL, Python</strong>
-                    </div>
-
                     <div class="signal-card signal-card-bottom">
                         <span class="signal-title">Current Focus</span>
-                        <strong>Web apps, backend systems, secure workflows</strong>
+                        <strong>AI applications, web development, and prompt automation</strong>
                     </div>
                 </aside>
             </div>
@@ -262,13 +256,13 @@ function escape($value)
             <section class="section section-about" id="about">
                 <div class="section-head">
                     <p class="section-kicker">About</p>
-                    <h2>Building web products that are clean, useful, and security-aware.</h2>
+                    <h2>Building web products that are clean, useful, and future-ready.</h2>
                 </div>
 
                 <div class="about-layout">
                     <article class="story-card">
                         <p>I like creating applications that are practical in real use, not just good on paper. My work combines frontend presentation, backend logic, data management, and user-focused structure so the final result feels polished and reliable.</p>
-                        <p>From malware scanning tools to admin dashboards and location-based systems, I enjoy turning project ideas into working software that solves real problems and can be improved over time.</p>
+                        <p>From AI content tools to admin dashboards and location-based systems, I enjoy turning project ideas into working software that solves real problems and can be improved over time.</p>
                     </article>
 
                     <div class="focus-stack">
@@ -286,7 +280,7 @@ function escape($value)
             <section class="section section-skills" id="skills">
                 <div class="section-head">
                     <p class="section-kicker">Skills</p>
-                    <h2>A balanced toolkit across development, databases, and cybersecurity.</h2>
+                    <h2>A modern toolkit across AI development, web engineering, and content creation.</h2>
                 </div>
 
                 <div class="skills-grid">
@@ -376,7 +370,7 @@ function escape($value)
                     <div class="contact-copy">
                         <p class="section-kicker">Contact</p>
                         <h2>Let's build something modern, useful, and dependable.</h2>
-                        <p>If you are hiring for an entry-level developer or security role, I would be glad to connect and talk through my projects and skills.</p>
+                        <p>If you are hiring for an entry-level developer or AI-focused role, I would be glad to connect and talk through my projects and skills.</p>
 
                         <div class="hero-actions">
                             <a class="button button-primary" href="mailto:<?php echo escape($profile['email']) ?>">Send Email</a>
