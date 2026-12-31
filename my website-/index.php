@@ -6,7 +6,7 @@ $profile = array(
     'location' => 'Davanagere, Karnataka',
     'phone' => '+91 6362479867',
     'phone_link' => 'tel:+916362479867',
-    'email' => 'abhishekap867@gmail.com',
+    'email' => 'shettiiiiii@gmail.com',
     'image' => 'assets/profile-photo.jpg?v=202612311452',
     'resume' => 'assets/SHETTY-A-P-RESUME.pdf',
 );
@@ -154,8 +154,8 @@ $achievements = array(
 $contactCards = array(
     array(
         'label' => 'Email',
-        'value' => 'abhishekap867@gmail.com',
-        'link' => 'mailto:abhishekap867@gmail.com',
+        'value' => 'shettiiiiii@gmail.com',
+        'link' => 'mailto:shettiiiiii@gmail.com',
     ),
     array(
         'label' => 'Phone',
