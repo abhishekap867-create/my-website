@@ -6,6 +6,8 @@ $profile = array(
     'location' => 'Davanagere, Karnataka',
     'phone' => '+91 6362479867',
     'phone_link' => 'tel:+916362479867',
+    'instagram' => 'https://www.instagram.com/shettiiii/',
+    'whatsapp' => 'https://wa.me/916362479867',
     'email' => 'shettiiiiii@gmail.com',
     'image' => 'assets/profile-photo.jpg?v=202612311452',
     'resume' => 'assets/SHETTY-A-P-RESUME.pdf',
@@ -378,6 +380,8 @@ function escape($value)
                         <div class="hero-actions">
                             <a class="button button-primary" href="mailto:<?php echo escape($profile['email']) ?>">Send Email</a>
                             <a class="button button-secondary contact-secondary" href="<?php echo escape($profile['phone_link']) ?>">Call Me</a>
+                            <a class="button button-secondary contact-secondary" href="<?php echo escape($profile['instagram']) ?>" target="_blank" rel="noopener noreferrer">Instagram</a>
+                            <a class="button button-secondary contact-secondary" href="<?php echo escape($profile['whatsapp']) ?>" target="_blank" rel="noopener noreferrer">WhatsApp</a>
                         </div>
                     </div>
 
