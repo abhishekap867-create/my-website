@@ -1178,7 +1178,7 @@ body {
 
 .hero-name {
     position: absolute;
-    z-index: 1;
+    z-index: 3;
     top: -18px;
     left: 32px;
     color: var(--editorial-cream);
@@ -1188,6 +1188,7 @@ body {
     line-height: 0.9;
     letter-spacing: -0.09em;
     white-space: nowrap;
+    text-shadow: 0 2px 8px rgba(37, 41, 30, 0.24);
 }
 
 .portrait-card {
@@ -1405,9 +1406,9 @@ body {
     }
 
     .hero-name {
-        top: 12px;
+        top: 6px;
         left: 18px;
-        font-size: clamp(4.2rem, 15vw, 7rem);
+        font-size: clamp(3.2rem, 9vw, 4.2rem);
     }
 
     .portrait-card {
@@ -1444,9 +1445,9 @@ body {
     }
 
     .hero-name {
-        top: 14px;
+        top: 8px;
         left: 12px;
-        font-size: 3.7rem;
+        font-size: clamp(2.4rem, 11vw, 3.2rem);
     }
 
     .portrait-card {
@@ -1454,7 +1455,7 @@ body {
     }
 
     .portrait-frame img {
-        height: 370px;
+        height: 350px;
     }
 
     .signal-card {
