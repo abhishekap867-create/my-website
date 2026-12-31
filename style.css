@@ -32,7 +32,7 @@ body {
     margin: 0;
     min-height: 100vh;
     color: var(--ink);
-    font-family: "Segoe UI", "Trebuchet MS", sans-serif;
+    font-family: "Caveat", cursive;
     background:
         radial-gradient(circle at top left, rgba(223, 153, 71, 0.24), transparent 24%),
         radial-gradient(circle at 82% 12%, rgba(122, 160, 139, 0.2), transparent 22%),
@@ -208,7 +208,7 @@ html {
     border-radius: 18px;
     background: linear-gradient(135deg, var(--accent), #f2c17c);
     color: var(--primary);
-    font-family: "Palatino Linotype", Georgia, serif;
+    font-family: "Caveat", cursive;
     font-size: 1rem;
     font-weight: 700;
     letter-spacing: 0.08em;
@@ -265,7 +265,7 @@ html {
 .timeline-item h3,
 .achievement-panel h3,
 .contact-copy h2 {
-    font-family: "Palatino Linotype", Georgia, serif;
+    font-family: "Caveat", cursive;
 }
 
 .hero-kicker,
@@ -1031,7 +1031,7 @@ body {
     background:
         radial-gradient(circle at 15% 8%, rgba(232, 234, 219, 0.08), transparent 22rem),
         #24281f;
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-family: "Caveat", cursive;
 }
 
 .page-shell {
@@ -1126,7 +1126,7 @@ body {
 .hero-subtitle {
     max-width: 17rem;
     color: var(--editorial-deep);
-    font-family: "Palatino Linotype", Georgia, serif;
+    font-family: "Caveat", cursive;
     font-size: 2.15rem;
     font-weight: 700;
     line-height: 1.05;
@@ -1182,7 +1182,7 @@ body {
     top: -18px;
     left: 32px;
     color: var(--editorial-cream);
-    font-family: "Arial Black", "Segoe UI", sans-serif;
+    font-family: "Caveat", cursive;
     font-size: clamp(5.2rem, 9vw, 8.8rem);
     font-weight: 900;
     line-height: 0.9;
@@ -1272,7 +1272,7 @@ body {
 
 .section-head h2,
 .contact-copy h2 {
-    font-family: "Palatino Linotype", Georgia, serif;
+    font-family: "Caveat", cursive;
     color: var(--editorial-deep);
 }
 

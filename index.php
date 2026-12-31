@@ -182,7 +182,10 @@ function escape($value)
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo escape($profile['name']) ?> | Modern Portfolio</title>
     <meta name="description" content="Modern personal portfolio for <?php echo escape($profile['name']) ?>, a full-stack developer and AI enthusiast.">
-    <link rel="stylesheet" href="style.css?v=202612311430">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=202612311455">
 </head>
 <body>
     <header class="site-header">
